@@ -1,33 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">messenger edge tool line-free portfolio visual</title>
-  <desc id="desc">English ASCII-safe SVG visual for messenger-edge-tool without moving connector lines.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="55%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#2563eb" />
-    </linearGradient>
-    <style>
-      .title { font: 800 34px Segoe UI, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0; }
-      .subtitle { font: 650 19px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
-      .chipText { font: 800 15px Segoe UI, Arial, sans-serif; fill: #0f172a; letter-spacing: 0; }
-      .panel { fill: rgba(15,23,42,.54); stroke: rgba(255,255,255,.20); stroke-width: 1.2; }
-      .pulse { animation: pulse 3.4s ease-in-out infinite; transform-origin: center; }
-      .soft { animation: soft 4.8s ease-in-out infinite; transform-origin: center; }
-      @keyframes pulse { 0%, 100% { opacity: .78; transform: scale(.99); } 50% { opacity: 1; transform: scale(1.02); } }
-      @keyframes soft { 0%, 100% { opacity: .68; } 50% { opacity: 1; } }
-    </style>
-  </defs>
-  <rect width="1200" height="360" rx="26" fill="url(#bg)" />
-  <rect x="38" y="34" width="1124" height="292" rx="22" class="panel" />
-  <text x="72" y="66" class="title">messenger edge tool</text>
-  <text x="72" y="96" class="subtitle">Python/Tkinter desktop tool using Microsoft Edge and Playwright for</text>
-  <text x="72" y="124" class="subtitle">local context extraction and human-controlled AI draft support.</text>
-  <g>
-    <g class="pulse"><rect x="89" y="248" width="190" height="48" rx="16" fill="#e0f2fe" /><text x="184.0" y="278" text-anchor="middle" class="chipText">automation</text></g>
-    <g class="pulse"><rect x="297" y="248" width="190" height="48" rx="16" fill="#dcfce7" /><text x="392.0" y="278" text-anchor="middle" class="chipText">microsoft edge</text></g>
-    <g class="pulse"><rect x="505" y="248" width="190" height="48" rx="16" fill="#fef9c3" /><text x="600.0" y="278" text-anchor="middle" class="chipText">playwright</text></g>
-    <g class="pulse"><rect x="713" y="248" width="190" height="48" rx="16" fill="#fee2e2" /><text x="808.0" y="278" text-anchor="middle" class="chipText">python</text></g>
-    <g class="pulse"><rect x="921" y="248" width="190" height="48" rx="16" fill="#dbeafe" /><text x="1016.0" y="278" text-anchor="middle" class="chipText">tkinter</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="256" viewBox="0 0 1120 256" role="img" aria-labelledby="title desc">
+  <title id="title">Messenger drafting desktop app</title>
+  <desc id="desc">Local browser profile. Optional AI drafting. Manual review.</desc>
+  <style>
+    text {font-family: "Segoe UI", Arial, sans-serif}
+    .caption {font-size: 18px; font-weight: 650; letter-spacing: 2px; fill: #91d7cb}
+    .heading {font-size: 38px; font-weight: 700; fill: #faf7ed}
+    .step {font-size: 23px; font-weight: 650; fill: #122a35}
+    .light {fill: #efbd61}
+    @media (prefers-reduced-motion: no-preference) {
+      .light {animation: blink 4s ease-in-out infinite}
+      @keyframes blink {0%, 100% {opacity: .62} 50% {opacity: 1}}
+    }
+  </style>
+  <rect width="1120" height="256" rx="18" fill="#12313f"/>
+  <circle class="light" cx="54" cy="43" r="7"/>
+  <text class="caption" x="76" y="49">MICROSOFT EDGE</text>
+  <text class="heading" x="45" y="105">Messenger drafting desktop app</text>
+  <rect x="44" y="137" width="332" height="78" rx="8" fill="#faf4e6"/>
+  <text x="210" y="185" text-anchor="middle" class="step">Local browser profile</text>
+  <rect x="394" y="137" width="332" height="78" rx="8" fill="#d4eee9"/>
+  <text x="560" y="185" text-anchor="middle" class="step">Optional AI drafting</text>
+  <rect x="744" y="137" width="332" height="78" rx="8" fill="#b5e1dc"/>
+  <text x="910" y="185" text-anchor="middle" class="step">Manual review</text>
 </svg>

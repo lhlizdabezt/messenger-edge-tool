@@ -1,26 +1,8 @@
-# v1.1.1 - Visual Label Cleanup
+# Messenger Edge Tool 1.2.0
 
-## Change
+- Check the conversation address before reading the thread and again before sending. Stop if the editor text differs from the approved reply.
+- Ask for approval before transmitting reviewed context to a model provider. Reject redirects and URLs containing embedded credentials.
+- Keep conversation monitoring local. Leave longer replies and appended drafts for manual review in Edge.
+- Install the pinned Playwright dependency in a project environment and check it before launching.
 
-- Removed the nonessential lower caption bar from both SVG workflow visuals after it overlapped the animated skill chips in GitHub rendering.
-
-## Verification
-
-- Rendered both SVG sizes locally and confirmed clear chip labels with no caption or backing bar crossing the panel.
-
-# Portfolio Refresh - August 29, 2026
-
-## Scope
-
-This release documents the local Python, Tkinter, Edge, and Playwright workflow from the actual source files.
-
-## Changes
-
-- Replaced generic review prose with installation, privacy, and operator-control guidance.
-- Removed the automatic-send demonstration path. Conversation polling now creates a draft only; sending remains an explicit confirmed action.
-- Kept local browser profiles, contacts, virtual environments, and API-key files excluded from Git.
-- Included the tagged source archive and checked SVG workflow visual.
-
-## Boundary
-
-The project is a local operator tool, not a bulk sender, unattended messaging service, or account-automation platform.
+All 16 offline tests passed with simulated data. The release does not include a browser session, contact list, or API key. Live delivery and third-party model responses were outside the test run.
